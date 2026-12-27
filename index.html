@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file: blob:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data: blob: https://raw.githubusercontent.com; font-src 'self' file: data:; connect-src 'self' https://raw.githubusercontent.com https://api.github.com https://ntfy.sh; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'; manifest-src 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0f2b40">
+<meta name="author" content="Zakaria Ait El Caid">
+<meta name="description" content="Orbitale : cours, travaux pratiques, TD et entraînement en physique-chimie pour les classes préparatoires.">
+<title>Orbitale</title>
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="splash" aria-hidden="true">
+  <img src="img/logo.svg" alt="" width="112" height="112">
+  <div class="splash-title">Orbitale</div>
+  <div class="splash-sub">Physique-Chimie · CPGE</div>
+  <div class="splash-by">par <b>Zakaria Ait El Caid</b></div>
+</div>
+
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#/">
+      <img src="img/logo.svg" alt="" width="44" height="44">
+      <span><b>Orbitale</b><small>Sciences · CPGE</small></span>
+    </a>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-foot">
+      <div class="muted">Conçu par</div>
+      <div class="side-auteur">Zakaria Ait El Caid</div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn back" id="btnBack" aria-label="Retour" hidden>
+        <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg>
+      </button>
+      <div class="topbar-title" id="pageTitle">Accueil</div>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btnTheme" aria-label="Thème clair ou sombre" title="Thème clair / sombre">
+          <svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+
+  <nav class="tabbar" id="tabbar"></nav>
+</div>
+
+<div id="lightbox" hidden>
+  <button class="icon-btn lb-close" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div class="lb-stage"><img alt=""></div>
+  <div class="lb-hint">Double‑tap ou molette pour zoomer</div>
+</div>
+<div id="toast" role="status"></div>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/katex/mhchem.min.js"></script>
+<script src="vendor/katex/auto-render.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/secure.js"></script>
+<script src="js/app.bin.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>

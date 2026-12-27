@@ -1083,8 +1083,13 @@ code.py-ic{font:600 .9em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;ba
   background-repeat:repeat;
 }
 .crs-body>*,.tpzone>*,.corrige-in>*{position:relative;z-index:1}
+/* Anti-copie du texte des cours */
+.crs-body,.tpzone,.corrige-in,.crs-top,.detail,.about-body{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-touch-callout:none}
+.crs-body input,.crs-body textarea,.tpzone input,.tpzone textarea,.detail input{-webkit-user-select:text;user-select:text}
+/* Impression bloquée : la page ne sort pas, un grand nom en diagonale s'affiche */
 @media print{
   html,body{background:#fff!important}
   body>*{display:none!important}
-  body::before{content:"Document protégé — impression non autorisée. © Ait El Caid";display:block;padding:40px;font:600 16px/1.6 Arial,sans-serif;color:#000}
+  body::before{content:"Ait El Caid";position:fixed;top:0;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;transform:rotate(-32deg);font:800 64px/1 Arial,sans-serif;color:#cfcfcf;letter-spacing:2px}
+  body::after{content:"Document protégé — impression non autorisée. © Ait El Caid";position:fixed;left:0;right:0;bottom:48px;text-align:center;font:600 14px Arial,sans-serif;color:#000}
 }

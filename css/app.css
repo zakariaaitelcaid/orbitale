@@ -1090,6 +1090,5 @@ code.py-ic{font:600 .9em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;ba
 @media print{
   html,body{background:#fff!important}
   body>*{display:none!important}
-  body::before{content:"Ait El Caid";position:fixed;top:0;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;transform:rotate(-32deg);font:800 64px/1 Arial,sans-serif;color:#cfcfcf;letter-spacing:2px}
-  body::after{content:"Document protégé — impression non autorisée. © Ait El Caid";position:fixed;left:0;right:0;bottom:48px;text-align:center;font:600 14px Arial,sans-serif;color:#000}
+  body::before,body::after{content:none!important;display:none!important}
 }

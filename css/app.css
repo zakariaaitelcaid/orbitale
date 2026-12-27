@@ -1063,3 +1063,15 @@ code.py-ic{font:600 .9em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;ba
 .prog-ch>summary::before{content:"▸ ";color:var(--accent)}
 .prog-ch[open]>summary::before{content:"▾ "}
 .prog-ch ul{margin:4px 0 10px 8px}
+/* Avant-propos sur l'accueil */
+.ap-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:0 16px;margin:16px 0}
+.ap-card>summary{cursor:pointer;list-style:none;font-weight:800;font-size:1.05em;padding:14px 0;color:var(--accent)}
+.ap-card>summary::-webkit-details-marker{display:none}
+.ap-card>summary::after{content:"▾";float:right;opacity:.6}
+.ap-card[open]>summary::after{content:"▴"}
+.ap-body{padding-bottom:14px;line-height:1.6}
+.ap-body p{margin:8px 0}
+.ap-steps{display:grid;gap:8px;margin:12px 0;padding:14px;border-radius:12px;background:var(--bg2,rgba(127,127,127,.08));border:1px solid var(--line)}
+.ap-steps>div{font-size:.97em}
+.ap-it{text-align:center;font-style:italic;font-size:1.1em;margin-top:14px!important;color:var(--accent)}
+.ap-sign{text-align:right;font-weight:700}

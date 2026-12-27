@@ -1,4 +1,4 @@
-const C='app-v4-17-0';const F=[
+const C='app-v4-18-0';const F=[
 './',
 'css/app.css',
 'img/icon-192.png',

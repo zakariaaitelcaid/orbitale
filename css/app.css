@@ -1092,3 +1092,6 @@ code.py-ic{font:600 .9em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;ba
   body>*{display:none!important}
   body::before,body::after{content:none!important;display:none!important}
 }
+
+.tp-theorie h3{margin-top:0}
+.tp-theorie .cx{margin:10px 0}

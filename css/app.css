@@ -1099,3 +1099,7 @@ code.py-ic{font:600 .9em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;ba
 .mentions-copy{margin-top:18px;font-size:12px;color:var(--muted);opacity:.75;text-align:center}
 
 .volet-h{margin:26px 0 6px;font-size:15px;font-weight:800;letter-spacing:.3px;padding:8px 12px;border-radius:10px;background:linear-gradient(135deg,rgba(184,116,26,.16),rgba(184,116,26,.04));border:1px solid rgba(184,116,26,.25);color:var(--fg)}
+
+.crs-fig2{margin:16px 0;text-align:center}
+.crs-fig2 img{max-width:100%;height:auto;border:1px solid rgba(128,128,128,.3);border-radius:10px;background:#fff;padding:8px}
+.crs-fig2 figcaption{font-size:12.5px;color:var(--muted);margin-top:6px;font-style:italic}
